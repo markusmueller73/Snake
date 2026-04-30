@@ -1,0 +1,11 @@
+[package]
+name = "snake"
+version = "0.1.1"
+author = "Markus Mueller"
+email = "markus.mueller.73@hotmail.de"
+license = "MIT"
+edition = "2024"
+
+[dependencies]
+crossterm = "0.29"
+rand = { version = "0.10.1", default-features = false, features = [ "thread_rng" ] }
